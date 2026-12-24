@@ -30,6 +30,8 @@
 | 项目 | 简介 |
 | ---- | ---- |
 | [**Comet**](https://github.com/rpamis/comet) | ☄️ 面向编码的可恢复长任务工作流与 Skill 平台 —— Native/Classic 双模式，Rubric/Pass@k 科学评测驱动 Skill 进化 |
+| [**ai-graphrag-portfolio**](https://manus-dh.github.io/ai-graphrag-portfolio/) | 🧠 多模态知识库与深度研究平台 —— FastAPI + Vue 3 + LangGraph，向量与 BM25 混合检索、自适应问答与可断点续跑的深度研究 Agent |
+| [**toyharness-portfolio**](https://manus-dh.github.io/toyharness-portfolio/) | 🧩 可运行的 Agent 应用外壳 —— 模型只输出 tool_calls 意图，宿主负责确定性护栏、人工审批与流式观测 |
 | [**AOCI-CODE**](https://github.com/aoci-spec/aoci-code) | 📐 AOCI 规范的代码实现 —— 面向 Agent 的开放协作接口 |
 | [**motion-web**](https://github.com/feitangyuan/motion-web) | 🎞️ 动效优先的创意 Web 框架与组件库 |
 | [**LobeHub**](https://github.com/lobehub/lobehub) | 🤖 首席 Agent 运营官 —— 把你的 Agent 编排成 7×24 全天候自动化运行 |
